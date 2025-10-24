@@ -1,6 +1,8 @@
-# sign-language-detector-python
+SIGN LANGUAGE TRANSLATION SYSTEM (Python)
 
-Sign language detector with Python, OpenCV and Mediapipe !
+This project develops a real-time translation system designed to convert American Sign Language (ASL) alphabet gestures into English text and speech. The system accurately identifies hand signs and outputs the corresponding English alphabet, accompanied by synthesized voice feedback and an accuracy score for each prediction.
 
-[![Watch the video](https://img.youtube.com/vi/MJCSjXepaAM/0.jpg)](https://www.youtube.com/watch?v=MJCSjXepaAM)
-[Generate POJOs.groovy](..%2F..%2F..%2FAppData%2FRoaming%2FJetBrains%2FPyCharm2024.2%2Fextensions%2Fcom.intellij.database%2Fschema%2FGenerate%20POJOs.groovy)
+The model is self-trained on a custom ASL dataset and allows for easy adaptation to other sign languages.
+
+It uses the following python libraries:
+OpenCV, Mediapipe, NumPy, OS, cv2, pickle ,sklearn ,gTTs, pygame
